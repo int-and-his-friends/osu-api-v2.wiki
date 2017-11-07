@@ -9,12 +9,21 @@
 - POST
 - application/json
 #### params
-```json
+```javascript
 { 
-  "username":"{username}", 
-  "password":"{password}", 
-  "grant_type":"password", 
-  "client_id":"5", 
-  "client_secret": "FGc9GAtyHzeQDshWP5Ah7dega8hJACAJpQtw6OXk"
+  "username": "{username}", 
+  "password": "{password}", 
+  "grant_type": "password", 
+  "client_id": "5", 
+  "client_secret": "FGc9GAtyHzeQDshWP5Ah7dega8hJACAJpQtw6OXk" // https://github.com/ppy/osu/blob/7fa3ac8cf26bd16ea207ba6e0dcb5017086ab191/osu.Game/Online/API/APIAccess.cs#L24
+}
+```
+#### response
+```json
+{
+    "token_type": "Bearer",
+    "expires_in": 86399,
+    "access_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImp0aSI6ImI5Nzk3YTNkZThmZTEyZWYzNWJmYmIwZTdiNDU4ZGJiZjkzOGJlMWZlOTVjYmEzZjk4NTIwZTIyNmZlZjQ4NGE4NDQyY2UwZmM0MDJkM2IyIn0.eyJhdWQiOiI1IiwianRpIjoiYjk3OTdhM2RlOGZlMTJlZjM1YmZiYjBlN2I0NThkYmJmOTM4YmUxZmU5NWNiYTNmOTg1MjBlMjI2ZmVmNDg0YTg0NDJjZTBmYzQwMmQzYjIiLCJpYXQiOjE1MTAwNjQ2NjAsIm5iZiI6MTUxMDA2NDY2MCwiZXhwIjoxNTEwMTUxMDYwLCJzdWIiOiIxMDc3NzMwNyIsInNjb3BlcyI6W119.CftTuyGNebUYR58f3Wvu_3iSalDSGD-IjJl_aAYFm0FGrsmsxEg_-qktIF87FUXnUjm8fq-Chcfx-HfQ2oOOweevmgtvW9Uflk5faEvP35xy-TING_73aUuxtTVrBJNtmAw4Tde3eAnzL0VhtYReK8yBuEECmWrr8p1Uh-EmP5MhoyQ1N9T5nMoqAQANIQRsnq1-EbsL1wMRvWlE7M1zagor8Sgs5o9NttU5n85KHPU0SPsEOMQmptCdSsUOvGu_f06VLier3sXvAG8ctT7CziQGzLxx76UImpHGZdcH0xZZ6VobryuURWY3r3em9picsLIBkceW3EQZVO7y3THkPXDHXzk8gtzFZBkhcoNhsfEbT5uoPZtm-YJ9yxjQ85HIII7BUE5UCepL-GXnpkIY7nGMnrh1icTinRvr8yRCNQaY0sQAtVxLUXs9sFvsyISrfVKYhbjmSPqtgi45PwSWjbeOjuFLDnONVjKYxjkZFfMrZEbRyGM1oj5mXBzmeuQ2vTidn9mZ_dck-UmFXflLM_NxWxmRvMpm0H_k_dUooMIFGHL2YMDv_vwd0Wb3iY6WdsU98Yslveqzk-dTaZTntzQNJ6fJA2lVAaJfIBIoZdgWCHDL604BHYQrNQoZERlw9IfGcN_qXbF6HtQ196ElYwFM58I4tN8PaZgJ12oe068",
+    "refresh_token": "def502005618e6d79d6b4ab2e93eb554cc4c07275da6ec8053afc48c66c0def12f1b62d7c8a3e8986c41c84a21ca0b5d80014ec2f92cfbf849e8a3cbb86d7d47b81d31a68510d888e9314e8e20737104566cb725ab8023a7409dc1be60e980308588ca6c9d62f1fee14f0461c483f321c9e82b6526c45c8af42e2477225831d5988c6a8a040084d5e5138fc116bff77e14c9f2c3757e1367496da5e7bab955e3bfd98ce7e22b1120e431a56f822078a7f72fb62743f151154e68256c0757b012b6f0b568a2488e398e0acaa7392d2f59f57bea2f8ac146e36584d5719f1ee3d4ef62dc10ec51caefdc0b3c7696a1d41c1e014008ccf18315ef97ad104a08a109a84c7f0007677f3e7b056f551df66b90df06aee2f6088ccef608bee337b93a77f4f425a5fd1a2f744071ce524b74b4acaeffe06c71b26d89608f7cc7ec7f9b21a584b303dc503a00d3caab4857de0be6ca4e415c40269fa0f0b340a4b7a00883c9337a0e6eae8b1f"
 }
 ```
