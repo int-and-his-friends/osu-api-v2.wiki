@@ -72,6 +72,13 @@ else:
 
 ```
 
+将获取到的 `access_token` 放入 `Authorization` 请求头中，在 Token 开头加入 `Bearer `
+如：
+```
+Authorization:
+Bearer tokentokentokentokentokentokentokentokentokentokentokentokentokentokentokentoken
+```
+---
 ## 获取用户
 **users/{uid}[/mode]**   
 
