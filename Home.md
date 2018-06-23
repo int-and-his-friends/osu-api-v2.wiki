@@ -81,7 +81,11 @@ Authorization:
 Bearer tokentokentokentokentokentokentokentokentokentokentokentokentokentokentokentoken
 ```
 #### 关于 `refresh_token` 的补充说明
-`refresh_token` 只能使用一次，失效时间未知。多次通过用户名和密码获取 token 不会导致旧的 token 失效。
+一旦使用 `refresh_token` 刷新 token，旧的 token 会失效。通过用户名和密码获取新的 token 不会导致旧的 token 失效。
+
+获取和刷新 token 时，如果用户名、密码或 `refresh_token` 不正确或无效，会返回 HTTP 状态码 401 (Unauthorized)。
+
+但是，请求 API 时如果 token 无效，返回的状态码依然是 200。此时 Content-Type 是 'text/html'。
 
 ---
 ## 获取用户
