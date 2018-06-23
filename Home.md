@@ -80,6 +80,9 @@ else:
 Authorization:
 Bearer tokentokentokentokentokentokentokentokentokentokentokentokentokentokentokentoken
 ```
+#### 关于 `refresh_token` 的补充说明
+`refresh_token` 只能使用一次，失效时间未知。多次通过用户名和密码获取 token 不会导致旧的 token 失效。
+
 ---
 ## 获取用户
 **users/{uid}[/mode]**   
