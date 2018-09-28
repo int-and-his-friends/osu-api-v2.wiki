@@ -1,0 +1,67 @@
+When user authorize you to access his data, you'll get the authorization code. You should convert it into his token, then you will be able to access his data. This article will explain how to implement this workflow.
+
+There are three character in this article: App, osu-web and User.
+
+# Step 1: Build a link [App -> User] 
+
+Build a link for user to click.
+
+>`https://osu.ppy.sh/oauth/authorize?response_type=code&client_id={$client_id}&redirect_uri={$redirect_uri}&state={$state}&scope={$scope}`
+
+| Parameter | Description |
+| :-- | :-- |
+| $client_id | * Client ID |
+| $redirect_uri | * Client redirect URI (URLencoded) |
+| $state | Used to mark who click the link |
+| $scope | Access scope (Not used now) |
+
+Mark "*" means required
+
+# Step 2: User authorize application [User -> osu-web]
+
+That link will lead user to osu-web's authorization page. User can accept or deny your application.
+
+We assume user click `Accept`.
+
+# Step 3: osu-web redirect [osu-web -> User -> App]
+
+osu-web will redirect user to following URI:
+>`{$redirect_uri}?code={$code}&state={$state}`
+
+| Parameter | Description |
+| :-- | :-- |
+| $redirect_uri | Client redirect URI |
+| $code | Authorization code |
+| $state | Used to mark who click the link (Not changed during redirection) |
+
+You (App) should handle this request and identify who click the link through the `$state`. We will use the `$code` in the next step.
+
+# Step 4: Converting authorization code to access token [App -> osu-web]
+
+We get the authorization code in the previous step, but it's useless. What we need is user's token. Let's convert it!
+
+## Request
+
+```http
+POST https://osu.ppy.sh/oauth/token
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=authorization_code
+&client_id=13
+&client_secret=********
+&redirect_uri=https%3A%2F%2Fexample.com%2Fcallback
+&code=*******************************
+```
+
+## Response
+
+```json
+{
+    "token_type": "Bearer",
+    "expires_in": 86400,
+    "access_token": "****",
+    "refresh_token": "****"
+}
+```
+
+Now you have user's token.
