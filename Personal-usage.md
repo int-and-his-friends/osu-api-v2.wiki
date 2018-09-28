@@ -5,9 +5,7 @@ Do you remember your client-id and its secret we create just now? If you forgot 
 Now let the bass kick~
 ~~O-oooooooooo AAAAE-A-A-I-A-U- JO-oooooooooooo AAE-O-A-A-U-U-A- E-eee-ee-eee AAAAE-A-E-I-E-A- JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAA~~
 
-# Create from authorization code
-
-WIP...
+# [Create from authorization code](Authorization-code)
 
 # ~~Create from password~~
 
