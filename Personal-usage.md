@@ -7,6 +7,8 @@ Now let the bass kick~
 
 # Create from password
 
+### Warning: This method require your client has `"password_client": true`, which is not available for us now.
+
 ## Request
 
 ```http
@@ -32,8 +34,6 @@ Content-Type: application/json
     "refresh_token": "****"
 }
 ```
-
-Now you have the token which can be used in API v2 🎉 
 
 # Create from authorization code
 
