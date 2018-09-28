@@ -1,5 +1,7 @@
 Original document can be found in [Laravel 5.6 Document](https://laravel.com/docs/5.6/passport#managing-clients# )
 
+Oauth clients is an important part of Oauth2.0 . Since osu-web does not have a page to manage it, this article will tell you how to manage your client through JSON API.
+
 # Create an client
 
 ## Request
@@ -78,6 +80,6 @@ Content-Type: application/json
 ```http
 200 OK
 ```
-If you try to delete a revoked client, it return 200 too. ¯\\\_(ツ)\_/¯
+If you try to delete a revoked client, it will also return 200 too. ¯\\\_(ツ)\_/¯
 
-If you try to delete a client that not belongs to you, it return `404 Not Found`.
+If you try to delete a client that does not belongs to you, it will return `404 Not Found`.
