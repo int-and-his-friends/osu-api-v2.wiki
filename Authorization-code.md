@@ -47,7 +47,7 @@ POST https://osu.ppy.sh/oauth/token
 Content-Type: application/x-www-form-urlencoded
 
 grant_type=authorization_code
-&client_id=13
+&client_id=1
 &client_secret=********
 &redirect_uri=https%3A%2F%2Fexample.com%2Fcallback
 &code=*******************************
