@@ -35,6 +35,6 @@ Content-Type: application/json
 
 Now you have the token which can be used in API v2 🎉 
 
-# Create from authorized code
+# Create from authorization code
 
 WIP...
