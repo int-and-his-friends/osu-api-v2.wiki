@@ -10,6 +10,7 @@ Oauth clients is an important part of Oauth2.0 . Since osu-web does not have a p
 POST https://osu.ppy.sh/oauth/clients
 X-CSRF-TOKEN: {Your CSRF Token here}
 Content-Type: application/json
+Cookie: osu_session={Your osu_session in cookies};
 
 {
     "name": "Example client",
@@ -17,7 +18,10 @@ Content-Type: application/json
 }
 ```
 
-CSRF Token can be found in your cookies when you visit osu-web with your account logged in.
+`CSRF Token` and `osu_session` can be found in your cookies when you visit osu-web with your account logged in.
+
+Only the first request require `osu_session`, further request don't require it. @_@(WTF happened???)  
+So remove `Cookie: osu_session=xxxxxxxxx;` after your first request.
 
 ## Return
 
@@ -63,6 +67,38 @@ Content-Type: application/json
 	  "id": 1
 	},{},...
 ]
+```
+
+# Edit your client
+
+## Request
+
+```http
+PUT https://osu.ppy.sh/oauth/clients/{client-id}
+X-CSRF-TOKEN: {Your CSRF Token here}
+Content-Type: application/json
+
+{
+    "name": "Example client",
+    "redirect": "https://example.com/callback"
+}
+```
+
+## Return
+
+```json
+{
+  "user_id": 9367540,
+  "name": "Example client",
+  "secret": "****************************",
+  "redirect": "https:\/\/example.com\/callback",
+  "personal_access_client": false,
+  "password_client": false,
+  "revoked": false,
+  "updated_at": "YYYY-mm-dd HH:ii:ss",
+  "created_at": "YYYY-mm-dd HH:ii:ss",
+  "id": 1
+}
 ```
 
 # Revoke your client
