@@ -26,6 +26,12 @@ Content-Type: application/json
 }
 ```
 
+| Parameter | Description |
+| :-- | :-- |
+| $username | Username |
+| $password | User's password |
+| $client_id | Client ID |
+
 ## Response
 
 ```json
