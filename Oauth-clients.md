@@ -90,7 +90,6 @@ Content-Type: application/json
 {
   "user_id": 9367540,
   "name": "Example client",
-  "secret": "****************************",
   "redirect": "https:\/\/example.com\/callback",
   "personal_access_client": false,
   "password_client": false,
