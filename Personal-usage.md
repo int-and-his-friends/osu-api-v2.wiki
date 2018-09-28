@@ -28,7 +28,7 @@ Content-Type: application/json
 }
 ```
 
-## Return
+## Response
 
 ```json
 {
