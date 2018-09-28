@@ -1,6 +1,6 @@
 When user authorize you to access his data, you'll get the authorization code. You should convert it into his token, then you will be able to access his data. This article will explain how to implement this workflow.
 
-There are three character in this article: App, osu-web and User.
+There are three characters in this article: App, osu-web and User.
 
 # Step 1: Build a link [App -> User] 
 
