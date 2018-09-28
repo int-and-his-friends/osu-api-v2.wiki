@@ -34,7 +34,7 @@ CSRF Token can be found in your cookies when you visit osu-web with your account
 }
 ```
 
-# Get your exist clients
+# Get your existing clients
 
 ## Request
 
