@@ -1,4 +1,4 @@
-In the last article, [Oauth client](Oauth-clients), we successfully create a client. If you do not want to make application that provide cross-site login, and you just want to fetch data from osu-web, this article will tell you how to create a token for yourself to use.
+In the last article, [Oauth clients](Oauth-clients), we successfully create a client. If you do not want to make application that provide cross-site login, and you just want to fetch data from osu-web, this article will tell you how to create a token for yourself to use.
 
 Do you remember your client-id and its secret we create just now? If you forgot to record it, don't worry. Check the last article, we told you how to get your clients. 😉 
 
