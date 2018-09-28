@@ -47,11 +47,18 @@ POST https://osu.ppy.sh/oauth/token
 Content-Type: application/x-www-form-urlencoded
 
 grant_type=authorization_code
-&client_id=1
-&client_secret=********
-&redirect_uri=https%3A%2F%2Fexample.com%2Fcallback
-&code=*******************************
+&client_id={$client_id}
+&client_secret={$client_secret}
+&redirect_uri={$redirect_uri}
+&code={$code}
 ```
+
+| Parameter | Description |
+| :-- | :-- |
+| $client_id | Client ID |
+| $client_secret | Client secret |
+| $redirect_uri | Client redirect URI (URLencoded) |
+| $code | Authorization code |
 
 ## Response
 
