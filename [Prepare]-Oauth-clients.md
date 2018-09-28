@@ -1,6 +1,6 @@
 Original document can be found in [Laravel 5.6 Document](https://laravel.com/docs/5.6/passport#managing-clients# )
 
-# Create an clients
+# Create an client
 
 ## Request
 
