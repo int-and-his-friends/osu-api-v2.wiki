@@ -18,10 +18,10 @@ POST https://osu.ppy.sh/oauth/token
 Content-Type: application/json
 
 { 
-  "username": "{username}", 
-  "password": "{password}", 
+  "username": "{$username}", 
+  "password": "{$password}", 
   "grant_type": "password", 
-  "client_id": "{client-id}", 
+  "client_id": "{$client_id}", 
   "client_secret": "********************"
 }
 ```
