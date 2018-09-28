@@ -33,7 +33,7 @@ Content-Type: application/json
 }
 ```
 
-Now you have the token can be used in API v2 🎉 
+Now you have the token which can be used in API v2 🎉 
 
 # Create from authorized code
 
