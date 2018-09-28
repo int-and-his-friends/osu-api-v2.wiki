@@ -78,6 +78,6 @@ Content-Type: application/json
 ```http
 200 OK
 ```
-If you delete an revoked client, it return 200 too. ¯\\\_(ツ)\_/¯
+If you try to delete a revoked client, it return 200 too. ¯\\\_(ツ)\_/¯
 
-If you try to delete an client that not belongs to you, it return `404 Not Found`.
+If you try to delete a client that not belongs to you, it return `404 Not Found`.
