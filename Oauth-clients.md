@@ -23,7 +23,7 @@ Cookie: osu_session={Your osu_session in cookies};
 Only the first request require `osu_session`, further request don't require it. @_@(WTF happened???)  
 So remove `Cookie: osu_session=xxxxxxxxx;` after your first request.
 
-## Return
+## Response
 
 ```json
 {
@@ -50,7 +50,7 @@ X-CSRF-TOKEN: {Your CSRF Token here}
 Content-Type: application/json
 ```
 
-## Return
+## Response
 
 ```json
 [
@@ -84,7 +84,7 @@ Content-Type: application/json
 }
 ```
 
-## Return
+## Response
 
 ```json
 {
@@ -110,7 +110,7 @@ X-CSRF-TOKEN: {Your CSRF Token here}
 Content-Type: application/json
 ```
 
-## Return
+## Response
 
 ```http
 200 OK
