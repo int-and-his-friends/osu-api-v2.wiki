@@ -21,7 +21,7 @@ Mark "*" means required
 
 That link will lead user to osu-web's authorization page. User can accept or deny your application.
 
-We assume user click `Accept`.
+We assume user click `Authorize`.
 
 # Step 3: osu-web redirect [osu-web -> User -> App]
 
