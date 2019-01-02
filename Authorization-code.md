@@ -23,6 +23,8 @@ That link will lead user to osu-web's authorization page. User can accept or den
 
 We assume user click `Authorize`.
 
+**_Note: If user click `Cancel`, see [Extra](#Extra)._**
+
 # Step 3: osu-web redirect [osu-web -> User -> App]
 
 osu-web will redirect user to following URI:
@@ -72,3 +74,10 @@ grant_type=authorization_code
 ```
 
 Now you have user's token.
+
+-----
+
+# Extra
+
+If user deny your request, user will be redirect to
+>`{$redirect_uri}?error=access_denied&state={$state}`
