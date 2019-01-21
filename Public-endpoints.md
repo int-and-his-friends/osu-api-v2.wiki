@@ -12,10 +12,23 @@ Return profile data.
 GET /me
 ```
 ## Response
+`statistics` is related to his `playmode`. You can't access any mode except his default mode, at least now.
 ```json
 {
   "id": 9367540,
   "username": "kj415j45",
+  ...
+  "playmode": "osu",
+  ...
+  "statistics": {
+    "level": {
+      "current": 83,
+      "progress": 39
+    },
+    "pp": 1740.15,
+    "pp_rank": 173525,
+    ...
+  },
   ...
 }
 ```
