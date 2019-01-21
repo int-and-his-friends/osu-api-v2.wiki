@@ -1,6 +1,6 @@
 For full endpoints list, check [ppy/osu-web:/routes/web.php@line`//API`](https://github.com/ppy/osu-web/blob/master/routes/web.php#L296-L378)
 
-Ref: [API v2 knowledge](API-v2-knowledge)
+Ref: [API v2 knowledge](API-v2-knowledge)  
 Don't forget to add `Authorization: {$token_type} {$token}`
 
 # `/me`
