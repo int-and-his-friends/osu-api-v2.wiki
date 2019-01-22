@@ -12,7 +12,7 @@ Build a link for user to click.
 | :-- | :-- |
 | $client_id | * Client ID |
 | $redirect_uri | * Client redirect URI (URLencoded) |
-| $state | Used to mark who click the link |
+| $state | An optional parameter which will be passed back to the redirect URI exactly like it got sent |
 | $scope | Access scope, default value:`identify`, possible value:`identify friends.read` (to apply more than one scope, separate them with space character ` `) |
 
 Mark "*" means required
@@ -34,7 +34,7 @@ osu-web will redirect user to following URI:
 | :-- | :-- |
 | $redirect_uri | Client redirect URI |
 | $code | Authorization code |
-| $state | Used to mark who click the link (Not changed during redirection) |
+| $state | Equals to the state you have previously passed to the authorize URL |
 
 You (App) should handle this request and identify who click the link through the `$state`. We will use the `$code` in the next step.
 
