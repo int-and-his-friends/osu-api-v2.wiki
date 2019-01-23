@@ -13,7 +13,7 @@ Build a link for user to click.
 | $client_id | * Client ID |
 | $redirect_uri | * Client redirect URI (URLencoded) |
 | $state | An optional parameter which will be passed back to the redirect URI exactly like it got sent |
-| $scope | Access scope, default value:`identify`, possible value:`identify friends.read` (to apply more than one scope, separate them with space character ` `) |
+| $scope | Access scope, default value:`identify`, possible value:`identify friends.read` (to apply more than one scope, separate them with space character `%20`) |
 
 Mark "*" means required
 
