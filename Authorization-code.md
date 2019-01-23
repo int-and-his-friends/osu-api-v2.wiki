@@ -13,13 +13,13 @@ Build a link for user to click.
 | $client_id | * Client ID |
 | $redirect_uri | * Client redirect URI (URLencoded) |
 | $state | An optional parameter which will be passed back to the redirect URI exactly like it got sent |
-| $scope | Access scope, default value:`identify`, possible value:`identify friends.read` (to apply more than one scope, separate them with space character `%20`) |
+| $scope | Access scope. `identify` will be applied whatever you request. Other possible value:`friends.read` (to apply more than one scope, separate them with space character `%20`) |
 
 Mark "*" means required
 
 # Step 2: User authorize application [User -> osu-web]
 
-That link will lead user to osu-web's authorization page. User can accept or deny your application.
+That link will open osu-web's authorization page. User can accept or deny your application.
 
 We assume user click `Authorize`.
 
