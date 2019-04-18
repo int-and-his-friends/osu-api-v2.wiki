@@ -1,6 +1,6 @@
 Original document can be found in [Laravel 5.6 Document](https://laravel.com/docs/5.6/passport#managing-clients# )
 
-Oauth clients is an important part of Oauth2.0 . Since osu-web does not have a page to manage it, this article will tell you how to manage your client through JSON API.
+OAuth clients is an important part of OAuth2.0 . Since osu-web does not have a page to manage it, this article will tell you how to manage your client through JSON API.
 
 # Create an client
 
