@@ -1,4 +1,4 @@
-For a full endpoints list, check [ppy/osu-web:/routes/web.php@line`//API`](https://github.com/ppy/osu-web/blob/master/routes/web.php#L296-L378)
+For a full endpoints list, check [ppy/osu-web:/routes/web.php@line`//API`](https://github.com/ppy/osu-web/blob/master/routes/web.php#L300-L373)
 
 Related: [API v2 knowledge](API-v2-knowledge)  
 Don't forget to add the `Authorization: {$token_type} {$token}` HTTP Header
