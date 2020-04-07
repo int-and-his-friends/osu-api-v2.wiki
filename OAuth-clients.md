@@ -1,10 +1,14 @@
-Original document can be found in [Laravel 5.6 Document](https://laravel.com/docs/5.6/passport#managing-clients# )
+# 🌟Through account settings
 
-OAuth clients is an important part of OAuth2.0 . Since osu-web does not have a page to manage it, this article will tell you how to manage your client through JSON API.
+Check the bottom of your [account settings](https://osu.ppy.sh/home/account/edit)
 
-# Create an client
+# ~~Through http request (not recommend)~~
 
-## Request
+Original document can be found in [Laravel 5.6 Document](https://laravel.com/docs/5.6/passport#managing-clients#)
+
+## Create an client
+
+### Request
 
 ```http
 POST https://osu.ppy.sh/oauth/clients
@@ -23,7 +27,7 @@ Cookie: osu_session={Your osu_session in cookies};
 Only the first request require `osu_session`, further request don't require it. @_@(WTF happened???)  
 So remove `Cookie: osu_session=xxxxxxxxx;` after your first request.
 
-## Response
+### Response
 
 ```json
 {
@@ -34,15 +38,15 @@ So remove `Cookie: osu_session=xxxxxxxxx;` after your first request.
   "personal_access_client": false,
   "password_client": false,
   "revoked": false,
-  "updated_at": "YYYY-mm-dd HH:ii:ss",
-  "created_at": "YYYY-mm-dd HH:ii:ss",
+  "updated_at": "2020-01-31 11:45:14",
+  "created_at": "2020-01-31 11:45:14",
   "id": 1
 }
 ```
 
-# Get your existing clients
+## Get your existing clients
 
-## Request
+### Request
 
 ```http
 GET https://osu.ppy.sh/oauth/clients
@@ -50,7 +54,7 @@ X-CSRF-TOKEN: {Your CSRF Token here}
 Content-Type: application/json
 ```
 
-## Response
+### Response
 
 ```json
 [
@@ -62,16 +66,16 @@ Content-Type: application/json
 	  "personal_access_client": false,
 	  "password_client": false,
 	  "revoked": false,
-	  "updated_at": "YYYY-mm-dd HH:ii:ss",
-	  "created_at": "YYYY-mm-dd HH:ii:ss",
+	  "updated_at": "2020-01-31 11:45:14",
+	  "created_at": "1919-08-10 11:45:14",
 	  "id": 1
 	},{},...
 ]
 ```
 
-# Edit your client
+## Edit your client
 
-## Request
+### Request
 
 ```http
 PUT https://osu.ppy.sh/oauth/clients/{client-id}
@@ -84,7 +88,7 @@ Content-Type: application/json
 }
 ```
 
-## Response
+### Response
 
 ```json
 {
@@ -94,15 +98,15 @@ Content-Type: application/json
   "personal_access_client": false,
   "password_client": false,
   "revoked": false,
-  "updated_at": "YYYY-mm-dd HH:ii:ss",
-  "created_at": "YYYY-mm-dd HH:ii:ss",
+  "updated_at": "2020-01-31 11:45:14",
+  "created_at": "1919-08-10 11:45:14",
   "id": 1
 }
 ```
 
-# Revoke your client
+## Revoke your client
 
-## Request
+### Request
 
 ```http
 DELETE https://osu.ppy.sh/oauth/clients/{client-id}
@@ -110,7 +114,7 @@ X-CSRF-TOKEN: {Your CSRF Token here}
 Content-Type: application/json
 ```
 
-## Response
+### Response
 
 ```http
 200 OK
